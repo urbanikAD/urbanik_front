@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root {
+  --primary: #3868b0;
+  --primary-hover: #2f5a99; 
+  --primary-select: #135bec1a;
+  --primary-select-border: #135bec40;
+}

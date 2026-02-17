@@ -1,0 +1,140 @@
+<div class="users-page">
+    <!-- Título -->
+    <div class="page-title">
+        <h2>Usuarios</h2>
+    </div>
+    
+    <!-- Header -->
+    <div class="users-header">
+        <div class="left">
+        <div class="search">
+            <span class="material-icons">search</span>
+            <input type="text" placeholder="Buscar usuario..." />
+        </div>
+        </div>
+
+        <div class="right">
+        <label class="per-page">
+            <span>Registros:</span>
+            <select>
+            <option>10</option>
+            <option selected>25</option>
+            <option>50</option>
+            <option>100</option>
+            </select>
+        </label>
+
+        <button class="btn-primary" type="button" routerLink="../create-user">
+            <span class="material-icons">add</span>
+            
+        </button>
+        </div>
+    </div>
+
+    <!-- Table card -->
+    <div class="card">
+        <div class="table-wrap">
+        <table class="users-table">
+            <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Rol</th>
+                <th>Estatus</th>
+                <th>Creado</th>
+                <th class="actions-col">Acciones</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            <!-- Ejemplo de filas (reemplaza con *ngFor cuando conectes TS) -->
+            <tr>
+                <td>
+                    <div class="name-meta">
+                        <div class="name">Sharon Hernández</div>
+                    </div>
+                </td>
+                <td>sharon&#64;urbanik.com</td>
+                <td><span class="badge badge-role">Admin</span></td>
+                <td><span class="badge badge-ok">Activo</span></td>
+                <td>2026-02-14</td>
+                <td class="actions-col">
+                <button class="btn-icon" type="button" title="Editar">
+                    <span class="material-icons">edit</span>
+                </button>
+                <button class="btn-icon danger" type="button" title="Eliminar">
+                    <span class="material-icons">delete</span>
+                </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="name-meta">
+                        <div class="name">Juan Díaz</div>
+                    </div>
+                </td>
+                <td>juan.diaz&#64;urbanik.com</td>
+                <td><span class="badge badge-role">Usuario</span></td>
+                <td><span class="badge badge-warn">Inactivo</span></td>
+                <td>2026-02-01</td>
+                <td class="actions-col">
+                <button class="btn-icon" type="button" title="Editar">
+                    <span class="material-icons">edit</span>
+                </button>
+                <button class="btn-icon danger" type="button" title="Eliminar">
+                    <span class="material-icons">delete</span>
+                </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <div class="name-meta">
+                        <div class="name">Ana Martínez</div>
+                    </div>               
+                </td>
+                <td>ana.martinez&#64;urbanik.com</td>
+                <td><span class="badge badge-role">Soporte</span></td>
+                <td><span class="badge badge-ok">Activo</span></td>
+                <td>2026-01-20</td>
+                <td class="actions-col">
+                <button class="btn-icon" type="button" title="Editar">
+                    <span class="material-icons">edit</span>
+                </button>
+                <button class="btn-icon danger" type="button" title="Eliminar">
+                    <span class="material-icons">delete</span>
+                </button>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <!-- Footer: pagination bottom-right -->
+        <div class="table-footer">
+        <div class="footer-left">
+            <span class="hint">Mostrando 1–25 de 120</span>
+        </div>
+
+        <div class="pagination">
+            <button class="page-btn" type="button" aria-label="Anterior">
+            <span class="material-icons">chevron_left</span>
+            </button>
+
+            <button class="page-number active" type="button">1</button>
+            <button class="page-number" type="button">2</button>
+            <button class="page-number" type="button">3</button>
+            <span class="dots">…</span>
+            <button class="page-number" type="button">8</button>
+
+            <button class="page-btn" type="button" aria-label="Siguiente">
+            <span class="material-icons">chevron_right</span>
+            </button>
+        </div>
+        </div>
+
+    </div>
+</div>
+
+

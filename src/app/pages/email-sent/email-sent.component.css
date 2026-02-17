@@ -1,0 +1,144 @@
+:host { display: block; }
+
+/* Igual que login: pantalla blanca, centrado, padding */
+.sent-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Igual que login: card con sombra y bordes suaves */
+.sent-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+}
+
+/* Header */
+.sent-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.sent-header h1 {
+  font-size: 22px;         /* similar al login */
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: #135bec;          /* primary */
+}
+
+.sent-header p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.45;
+  margin: 0 auto;
+  max-width: 320px;
+}
+
+/* Ícono estilo "success" pero en el mismo lenguaje visual del login */
+.sent-icon-outer {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 6px;
+  border-radius: 999px;
+  background: rgba(19, 91, 236, 0.10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.sent-icon-inner {
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: #135bec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 24px rgba(19, 91, 236, 0.30);
+}
+
+.sent-icon-inner .material-icons {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+/* decor dots */
+.dot {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(19, 91, 236, 0.25);
+}
+
+.dot-1 {
+  width: 10px;
+  height: 10px;
+  top: 6px;
+  right: 8px;
+  background: rgba(19, 91, 236, 0.20);
+}
+
+.dot-2 {
+  width: 8px;
+  height: 8px;
+  bottom: 6px;
+  left: 8px;
+  background: rgba(19, 91, 236, 0.30);
+}
+
+/* Actions */
+.sent-actions {
+  margin-top: 12px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #135bec;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #0f4dcc;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Hint + link */
+.hint {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 6px;
+  cursor: pointer;
+  color: #135bec;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}

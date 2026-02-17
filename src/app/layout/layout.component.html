@@ -1,0 +1,76 @@
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-badge">U</div>
+    <div class="brand-text">
+      <div class="brand-title">Urbanik</div>
+      <div class="brand-subtitle">Panel</div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    <button class="icon-btn" type="button" aria-label="Notificaciones">
+      <span class="material-icons">notifications</span>
+    </button>
+    <div class="profile-wrapper">
+      <button class="icon-btn" type="button" (click)="toggleMenu($event)">
+        <span class="material-icons">account_circle</span>
+      </button>
+
+      <div class="profile-menu" *ngIf="menuOpen" (click)="$event.stopPropagation()">
+        <button class="menu-item" (click)="goToProfile()">
+          <span class="material-icons">person</span>
+          <span>Profile</span>
+        </button>
+
+        <button class="menu-item" (click)="goToChangePassword()">
+          <span class="material-icons">lock</span>
+          <span>Cambiar contraseña</span>
+        </button>
+
+        <div class="divider"></div>
+
+        <button class="menu-item logout" (click)="logout()">
+          <span class="material-icons">logout</span>
+          <span>Cerrar sesión</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="sidebar">
+  <nav class="nav">
+    <a class="nav-item" routerLink="/app/dashboard" routerLinkActive="active">
+      <span class="material-icons">dashboard</span>
+      <span>Dashboard</span>
+    </a>
+
+    <a class="nav-item" routerLink="/app/users" routerLinkActive="active">
+      <span class="material-icons">group</span>
+      <span>Usuarios</span>
+    </a>
+
+    <a class="nav-item" routerLink="/app/settings" routerLinkActive="active">
+      <span class="material-icons">settings</span>
+      <span>Configuración</span>
+    </a>
+  </nav>
+</aside>
+
+<main class="content">
+  <div class="content-inner">
+    <!-- Aquí se renderizan TODAS las vistas del menú sin recargar la página -->
+    <router-outlet></router-outlet>
+  </div>
+</main>
+
+<footer class="footer">
+  <span>© {{ year }} Urbanik Administración. Todos los derechos reservados.</span>
+
+  <span class="footer-links">
+    <a href="#privacidad">Privacidad</a>
+    <a href="#terminos">Términos</a>
+    <span class="version">Versión 1.1.0</span>
+  </span>
+</footer>
+

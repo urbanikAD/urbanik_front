@@ -1,0 +1,37 @@
+<div class="forgot-container">
+  <div class="forgot-card">
+
+    <div class="forgot-header">
+      <div class="forgot-icon">
+        <span class="material-icons">lock_reset</span>
+      </div>
+
+      <h1>Recuperar Contraseña</h1>
+      <p>Ingrese su dirección de correo electrónico y le enviaremos instrucciones para restablecer su contraseña.</p>
+    </div>
+
+    <form>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+
+        <div class="input-wrapper">
+          <span class="material-icons">alternate_email</span>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            placeholder="name@example.com"
+            autocomplete="username"
+          />
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary" (click)="goToSent()">
+        <span>Recuperar</span>
+        <!--<span class="material-icons">arrow_forward</span>-->
+      </button>
+    </form>
+
+  </div>
+</div>
